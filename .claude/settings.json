@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__news-scraper__getTopic",
+      "mcp__news-scraper__getArticle"
+    ]
+  }
+}

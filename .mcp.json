@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "news-scraper": {
+      "type": "stdio",
+      "command": "python",
+      "args": [
+        "server.py"
+      ],
+      "env": {}
+    }
+  }
+}
